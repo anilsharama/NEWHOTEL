@@ -4,7 +4,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Header from "./pages/header";
 import Room from "./pages/rooms";
 import Home from "./pages/Home";
-import Services from "./pages/services";
+import Services from "./pages/Services";
 import Contact from "./pages/Contact";
 import Footer from "./pages/Footer";
 import Register from "./pages/register";

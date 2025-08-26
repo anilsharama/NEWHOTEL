@@ -23,7 +23,7 @@ function Register() {
     try {
       if (isLogin) {
         // 🔹 Login API call
-        const res = await axios.post("http://localhost:5000/api/login", {
+        const res = await axios.post("http://localhost:5000/api", {    //login
           email: formData.email,
           password: formData.password,
         });
@@ -34,7 +34,7 @@ function Register() {
 
       } else {
         // 🔹 Register API call
-        const res = await axios.post("http://localhost:5000/api/register", {
+        const res = await axios.post("http://localhost:5000/api", {       //register
           name: formData.name,
           email: formData.email,
           password: formData.password,
