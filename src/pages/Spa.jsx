@@ -11,8 +11,9 @@ const SpaAbout = () => {
       <div className="spa-about-text">
         <h2>💆‍♀️ About Our Spa</h2>
         <p>
-          Welcome to Serenity Spa — your sanctuary for relaxation and rejuvenation. 
-          Our expert therapists combine traditional techniques with modern therapies to provide a truly holistic experience.
+          Welcome to <strong>Serenity Spa</strong> — your sanctuary for relaxation and
+          rejuvenation. Our expert therapists combine traditional techniques with
+          modern therapies to provide a truly holistic experience.
         </p>
 
         <ul>

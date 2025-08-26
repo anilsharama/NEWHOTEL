@@ -12,6 +12,7 @@ const Pool = () => {
 
       {/* Pool Section */}
       <div className="pool-container">
+        {/* Image Section */}
         <div className="pool-image-wrapper">
           <img
             src="/images/pool.jpg"
@@ -20,6 +21,7 @@ const Pool = () => {
           />
         </div>
 
+        {/* Details Section */}
         <div className="pool-details">
           <h2>Relax & Refresh</h2>
           <p>

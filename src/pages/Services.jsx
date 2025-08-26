@@ -1,5 +1,12 @@
 import React from "react";
-import { BedDouble, Utensils, Waves, Dumbbell, Sparkles, Wifi } from "lucide-react";
+import {
+  BedDouble,
+  Utensils,
+  Waves,
+  Dumbbell,
+  Sparkles,
+  Wifi,
+} from "lucide-react";
 import "./services.css";
 
 const services = [
@@ -48,13 +55,17 @@ function Services() {
       <div className="services-grid">
         {services.map((service, index) => (
           <div key={index} className="service-card">
-            <div className="service-card-inner">
-              <img src={service.image} alt={service.title} className="service-image" />
-              <div className="service-content">
-                <service.icon className="service-icon" />
-                <h2>{service.title}</h2>
-                <p>{service.desc}</p>
-              </div>
+            <div className="service-image-wrapper">
+              <img
+                src={service.image}
+                alt={service.title}
+                className="service-image"
+              />
+            </div>
+            <div className="service-content">
+              <service.icon className="service-icon" />
+              <h2>{service.title}</h2>
+              <p>{service.desc}</p>
             </div>
           </div>
         ))}

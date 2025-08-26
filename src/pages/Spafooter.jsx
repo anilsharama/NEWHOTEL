@@ -5,12 +5,14 @@ const SpaFooter = () => {
   return (
     <footer className="spa-footer-container">
       <div className="spa-footer-content">
+        {/* Logo */}
         <div className="spa-logo">
           <h2>🌿 Serenity Spa</h2>
         </div>
 
+        {/* Footer Links */}
         <div className="spa-footer-links">
-          <div>
+          <div className="spa-footer-column">
             <h4>Services</h4>
             <ul>
               <li>Aromatherapy Massage</li>
@@ -19,7 +21,7 @@ const SpaFooter = () => {
               <li>Hydrotherapy</li>
             </ul>
           </div>
-          <div>
+          <div className="spa-footer-column">
             <h4>Contact</h4>
             <ul>
               <li>📞 +91 98765 43210</li>
@@ -27,7 +29,7 @@ const SpaFooter = () => {
               <li>📍 123 Wellness Street, Mumbai, India</li>
             </ul>
           </div>
-          <div>
+          <div className="spa-footer-column">
             <h4>Follow Us</h4>
             <ul>
               <li>Instagram</li>
@@ -37,6 +39,7 @@ const SpaFooter = () => {
           </div>
         </div>
 
+        {/* Bottom Section */}
         <div className="spa-footer-bottom">
           <p>© 2025 Serenity Spa. All rights reserved.</p>
         </div>

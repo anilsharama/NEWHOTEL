@@ -24,7 +24,7 @@ function Header() {
         <HashLink smooth to="/#Pool" className="nav-link" onClick={() => setMenuOpen(false)}>Pool</HashLink>
         <HashLink smooth to="/Dishs" className="nav-link" onClick={() => setMenuOpen(false)}>Food</HashLink>
         <HashLink smooth to="/Spa2" className="nav-link" onClick={() => setMenuOpen(false)}>Spa</HashLink>
-        <HashLink smooth to="/#servic" className="nav-link" onClick={() => setMenuOpen(false)}>Services</HashLink>
+        <HashLink smooth to="/#Servic" className="nav-link" onClick={() => setMenuOpen(false)}>Services</HashLink>
         <HashLink smooth to="/#about" className="nav-link" onClick={() => setMenuOpen(false)}>About</HashLink>
         <HashLink smooth to="/#contact" className="nav-link" onClick={() => setMenuOpen(false)}>Contact</HashLink>
       </nav>

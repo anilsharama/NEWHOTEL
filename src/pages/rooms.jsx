@@ -6,32 +6,35 @@ const RoomCard = ({ title, details, image, isExpanded, onToggle, onLogin }) => {
     return (
         <div className="room-card" id="Room">
             <img src={image} alt={title} className="room-image" />
-            <h3>{title}</h3>
-            <ul>
-                {details.map((detail, index) => (
-                    <li key={index}>{detail}</li>
-                ))}
-            </ul>
+            
+            <div className="room-content">
+                <h3>{title}</h3>
+                <ul>
+                    {details.map((detail, index) => (
+                        <li key={index}>{detail}</li>
+                    ))}
+                </ul>
 
-            {/* Extra details section */}
-            {isExpanded && (
-                <div className="extra-details">
-                    <p>
-                        This {title} offers premium comfort with modern
-                        amenities. Perfect for guests looking for
-                        relaxation and convenience during their stay.
-                    </p>
+                {/* Extra details */}
+                {isExpanded && (
+                    <div className="extra-details">
+                        <p>
+                            This {title} offers premium comfort with modern
+                            amenities. Perfect for guests looking for
+                            relaxation and convenience during their stay.
+                        </p>
+                    </div>
+                )}
+
+                {/* Buttons */}
+                <div className="button-group">
+                    <button className="learn-more" onClick={onToggle}>
+                        {isExpanded ? "Show Less" : "Learn More"}
+                    </button>
+                    <button className="login-btn" onClick={onLogin}>
+                        BOOKING
+                    </button>
                 </div>
-            )}
-
-            {/* Buttons container */}
-            <div className="button-group">
-                <button className="learn-more" onClick={onToggle}>
-                    {isExpanded ? "Show Less" : "Learn More"}
-                </button>
-                <button className="login-btn" onClick={onLogin}>
-                    BOOKING
-                </button>
             </div>
         </div>
     );
@@ -42,7 +45,7 @@ const Room = () => {
     const navigate = useNavigate(); 
 
     const rooms = [
-         {
+        {
             title: "Standard Room",
             details: [
                 "Garden Views",
@@ -53,38 +56,36 @@ const Room = () => {
             ],
             image: "/images/Room.jpg"
         }, {
-            title: "Standard Room",
+            title: "Deluxe Room",
             details: [
-                "Garden Views",
-                "30-35 sqm",
-                "Rainshower and bath",
-                "Low floor",
-                "Queen Bed"
+                "Sea Views",
+                "40 sqm",
+                "Luxury Bath",
+                "High floor",
+                "King Bed"
             ],
             image: "/images/Room1.jpg"
         }, {
-            title: "Standard Room",
+            title: "Executive Suite",
             details: [
-                "Garden Views",
-                "30-35 sqm",
-                "Rainshower and bath",
-                "Low floor",
-                "Queen Bed"
+                "Panoramic Views",
+                "60 sqm",
+                "Private Balcony",
+                "Dining Area",
+                "King Bed"
             ],
             image: "/images/Room2.jpg"
         }, {
-            title: "Standard Room",
+            title: "Presidential Suite",
             details: [
-                "Garden Views",
-                "30-35 sqm",
-                "Rainshower and bath",
-                "Low floor",
-                "Queen Bed"
+                "Ocean Views",
+                "120 sqm",
+                "Jacuzzi",
+                "Living & Dining",
+                "2 King Beds"
             ],
             image: "/images/Room4.jpg"
-        
-        },
-     
+        }
     ];
 
     const handleToggle = (index) => {
@@ -92,13 +93,12 @@ const Room = () => {
     };
 
     const handleLogin = () => {
-        // ✅ Always go to Login page
-        navigate("/login");
+        navigate("/login"); // always go to login page
     };
 
     return (
-        <div className="app">
-            <h1>Rooms & Suites</h1>
+        <div className="room-page">
+            <h1 className="room-title">Rooms & Suites</h1>
             <div className="room-container">
                 {rooms.map((room, index) => (
                     <RoomCard
@@ -108,7 +108,7 @@ const Room = () => {
                         image={room.image}
                         isExpanded={expandedIndex === index}
                         onToggle={() => handleToggle(index)}
-                        onLogin={handleLogin}  // ✅ Goes to login
+                        onLogin={handleLogin}
                     />
                 ))}
             </div>

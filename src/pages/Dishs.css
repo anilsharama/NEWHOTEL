@@ -1,161 +1,150 @@
+/* General container */
 .food-container {
-  min-height: 100vh;
-  background: linear-gradient(to bottom, #fff8e1, #ffffff);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 3rem 1.5rem;
+  padding: 80px 20px;
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
 }
 
 .food-wrapper {
   max-width: 1200px;
-  width: 100%;
+  margin: 0 auto;
 }
 
-/* Header */
 .food-header {
   text-align: center;
-  margin-bottom: 2.5rem;
+  margin-bottom: 50px;
 }
 
 .food-header h1 {
-  font-size: 2.5rem;
-  font-weight: 800;
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  color: #111;
 }
 
 .food-header p {
-  margin-top: 0.5rem;
+  font-size: 1.1rem;
   color: #555;
 }
 
-/* Grid */
+/* Grid layout (3 in a row by default) */
 .food-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 2rem;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
 }
 
-/* Card */
+/* Card styles */
 .food-card {
-  perspective: 1000px;
-}
-
-.food-card-inner {
-  position: relative;
-  height: 20rem;
-  border-radius: 1rem;
+  background-color: #fff;
+  border-radius: 15px;
   overflow: hidden;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
-  transform-style: preserve-3d;
-  transition: transform 0.7s ease-out;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
 }
 
-.food-card:hover .food-card-inner {
-  transform: rotateY(6deg) translateY(-6px) translateZ(6px);
+.food-card:hover {
+  transform: translateY(-5px);
 }
 
-/* Image */
-/* .food-image-wrapper {
-  /* position: absolute; */
-  /* inset: 0; */
-*/
+.food-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
 
 .food-image {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 1rem;
-  transition: transform 0.7s ease;
+  transition: transform 0.3s ease;
 }
 
 .food-card:hover .food-image {
   transform: scale(1.05);
 }
 
-.food-image-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to top, rgba(0,0,0,0.45), transparent);
-}
-
-/* Content */
 .food-content {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  padding: 1.5rem;
-  z-index: 10;
-  backface-visibility: hidden;
+  padding: 20px;
+  text-align: center;
 }
 
 .food-content h3 {
-  font-size: 1.25rem;
-  font-weight: 600;
-  color: white;
-  text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #111;
 }
 
 .food-content p {
-  margin-top: 0.5rem;
-  font-size: 0.9rem;
-  color: rgba(255,255,255,0.9);
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 10px;
 }
 
-/* Buttons */
-.food-buttons {
-  margin-top: 1rem;
-  display: flex;
-  gap: 0.75rem;
-}
-
+.btn-details,
 .btn-order {
-  padding: 0.5rem 1rem;
-  border-radius: 0.5rem;
-  background: rgba(255,255,255,0.9);
-  font-size: 0.9rem;
-  font-weight: 500;
-  cursor: pointer;
+  padding: 10px 20px;
+  margin-top: 10px;
   border: none;
-}
-
-.btn-order:hover {
-  background: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
 }
 
 .btn-details {
-  padding: 0.5rem 0.8rem;
-  border-radius: 0.5rem;
-  border: 1px solid rgba(255,255,255,0.3);
-  background: transparent;
-  color: rgba(255,255,255,0.9);
-  font-size: 0.9rem;
-  cursor: pointer;
+  background-color: #007bff;
+  color: #fff;
 }
 
 .btn-details:hover {
-  border-color: white;
-  color: white;
+  background-color: #0056b3;
 }
 
-/* Glow */
-.food-glow {
-  position: absolute;
-  top: -3rem;
-  left: -2.5rem;
-  width: 15rem;
-  height: 15rem;
-  border-radius: 50%;
-  filter: blur(40px);
-  opacity: 0.4;
-  background: rgba(251,191,36,0.6); /* amber */
-  transform: rotate(12deg);
+.btn-order {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.btn-order:hover {
+  background-color: #1e7e34;
+}
+
+.dish-expanded {
+  margin-top: 15px;
+  text-align: left;
+  font-size: 0.95rem;
+  color: #333;
 }
 
 /* Footer */
 .food-footer {
-  margin-top: 3rem;
+  margin-top: 40px;
   text-align: center;
-  font-size: 0.9rem;
-  color: #666;
+  color: #777;
+  font-size: 0.95rem;
+}
+
+/* Responsive Breakpoints */
+@media screen and (max-width: 1024px) {
+  .food-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards in one row */
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .food-grid {
+    grid-template-columns: 1fr; /* 1 card in one row */
+  }
+
+  .food-image-wrapper {
+    height: 180px;
+  }
+
+  .food-content h3 {
+    font-size: 1.3rem;
+  }
+
+  .food-content p {
+    font-size: 0.95rem;
+  }
 }
