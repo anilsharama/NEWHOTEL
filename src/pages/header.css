@@ -1,50 +1,84 @@
-/* Header container */
-body{
-    background-size: 1000px;
-      background-image: url("/images/anil.jpg");
-      
-}
+/* Basic header layout */
 .header {
-  width: 100%;
-  height: 80px;
-
-  background-color: #010005; 
   display: flex;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  padding: 0 40px;
-  position: sticky; /* keeps header on top when scrolling */
+  padding: 15px 30px;
+  background-color: #111;
+  color: white;
+  position: fixed;
+  width: 100%;
   top: 0;
   z-index: 1000;
-    justify-content: space-between;
 }
 
-/* Logo */
 .logo {
   font-size: 1.8rem;
   font-weight: bold;
-  color:bold #f4f4f7;
-   justify-content: center;
-   color: rgb(300, 100, 200);
-
 }
 
-/* Nav links */
 .nav {
   display: flex;
-  gap: 50px;
+  gap: 20px;
 }
 
-.nav a {
-  color: #fff;
+.nav-link {
+  color: white;
   text-decoration: none;
-  font-size: 1rem;
-  transition: color 0.3s;
-   align-items: center;
-   
+  font-weight: 500;
 }
 
-.nav a:hover {
-  color: #6737d7;
-  
+.nav-link:hover {
+  color: #f0c040;
+}
+
+/* Hamburger menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  transition: all 0.3s ease;
+}
+
+/* Hamburger open animation */
+.hamburger.open span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Responsive styles */
+@media screen and (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav {
+    position: fixed;
+    top: 65px;
+    right: -100%;
+    height: calc(100% - 65px);
+    width: 200px;
+    background-color: #111;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    transition: right 0.3s ease;
+  }
+
+  .nav.active {
+    right: 0;
+  }
 }
