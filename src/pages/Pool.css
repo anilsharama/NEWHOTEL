@@ -1,0 +1,75 @@
+.pool-page {
+  padding: 40px;
+  text-align: center;
+  background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+}
+
+.pool-title {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #00796b;
+}
+
+.pool-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.pool-image-wrapper {
+  flex: 1;
+  min-width: 300px;
+}
+
+.pool-image {
+  height: 300px;
+  width: 100%;
+  max-width: 600px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.pool-details {
+  flex: 1;
+  min-width: 300px;
+  text-align: left;
+}
+
+.pool-details h2 {
+  color: #004d40;
+  margin-bottom: 10px;
+}
+
+.pool-details p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.pool-details ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.pool-details li {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.book-btn {
+  padding: 12px 25px;
+  background: #00796b;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.book-btn:hover {
+  background: #004d40;
+}

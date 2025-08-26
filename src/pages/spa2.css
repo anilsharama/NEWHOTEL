@@ -1,0 +1,157 @@
+/* Container */
+.spa-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 1.5rem;
+}
+
+/* Header */
+.spa-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.spa-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #00796b;
+}
+
+.spa-header p {
+  margin-top: 0.5rem;
+  color: #555;
+}
+
+/* Grid: 3 cards in a row */
+.spa-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  gap: 2rem;
+  perspective: 1500px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Card */
+.spa-card {
+  height: 22rem;
+}
+
+.spa-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.spa-card:hover .spa-card-inner {
+  transform: rotateY(180deg);
+}
+
+/* Front & Back */
+.spa-card-front,
+.spa-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+/* Front */
+.spa-card-front {
+  background: #ffffff;
+}
+
+.spa-image-wrapper {
+  width: 100%;
+  height: 50%;
+  overflow: hidden;
+}
+
+.spa-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.spa-card:hover .spa-image {
+  transform: scale(1.05);
+}
+
+.spa-content {
+  padding: 1rem;
+}
+
+.spa-content h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #004d40;
+}
+
+.spa-content p {
+  font-size: 0.9rem;
+  color: #004d40;
+  margin-top: 0.5rem;
+}
+
+/* Back */
+.spa-card-back {
+  background: #00796b;
+  color: #fff;
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.spa-card-back p {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.spa-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  background: #004d40;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.spa-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 0 20px rgba(0,77,64,0.5);
+}
+
+/* Footer */
+.spa-footer {
+  margin-top: 3rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Responsive: stack cards on smaller screens */
+@media (max-width: 900px) {
+  .spa-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  }
+}
+
+@media (max-width: 600px) {
+  .spa-grid {
+    grid-template-columns: 1fr; /* 1 column */
+  }
+}
