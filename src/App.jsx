@@ -13,7 +13,7 @@ import Pool from "./pages/pool";
 import About from "./pages/about";
 import Food from "./pages/Food";
 import Spa from "./pages/Spa";
-import FoodPag from "./pages/dishs";
+import FoodPag from "./pages/Dishs";
 import Spa2 from "./pages/Spa2";
 import Footerdish from "./pages/Footerdish";
 import SpaFooter from "./pages/Spafooter";
