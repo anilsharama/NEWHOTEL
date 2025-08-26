@@ -1,6 +1,6 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
-import "./Spa2.css";
+// import "./Spa2.css";
 
 const servicesList = [
   {
