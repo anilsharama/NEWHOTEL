@@ -1,7 +1,7 @@
 // App.js
 import React, { useState } from "react";
 import { BrowserRouter as Router, Routes, Route, useNavigate, useParams } from "react-router-dom";
-import "./Dishs.css";
+// import "./Dishs.css";
 
 // Food Data
 const dishes = [
