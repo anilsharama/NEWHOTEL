@@ -14,7 +14,7 @@ import About from "./pages/about";
 import Food from "./pages/Food";
 import Spa from "./pages/Spa";
 import FoodPag from "./pages/dishs";
-import Spa2 from "./pages/spa2";
+import Spa2 from "./pages/Spa2";
 import Footerdish from "./pages/Footerdish";
 import SpaFooter from "./pages/Spafooter";
 import Booking from "./pages/Booking";
