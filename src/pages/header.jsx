@@ -11,7 +11,7 @@ function Header() {
         <NavLink to="/#Room" className="nav-link">Rooms</NavLink>
         <NavLink to="/#Pool" className="nav-link">Pool</NavLink>
         <NavLink to="/Dishs" className="nav-link">Food</NavLink>
-        <NavLink to="/spa2" className="nav-link">Spa</NavLink>
+        <NavLink to="/Spa2" className="nav-link">Spa</NavLink>
         <NavLink to="/#Servic" className="nav-link">Services</NavLink>
         <NavLink to="/#about" className="nav-link">About</NavLink>
         <NavLink to="/#contact" className="nav-link">Contact</NavLink>
