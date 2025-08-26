@@ -7,7 +7,7 @@ function Home() {
       <h1 style={{ textAlign: "center", fontSize: "36px", marginBottom: "10px" , color:"#e2e1e1ff" }}>
         Welcome to Our Website
       </h1>
-      <p style={{ textAlign: "center", color: "#d81717ff", marginBottom: "40px", color:"#e2e1e1ff" }}>
+      <p style={{ textAlign: "center", color: "#d81717ff", marginBottom: "40px",  }}>
         We provide professional services to help your business grow digitally.
       </p>
 
