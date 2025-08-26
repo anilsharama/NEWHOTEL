@@ -7,7 +7,7 @@ const navigate = useNavigate();
 
     
   return (
-    <div className="food-page">
+    <div className="food-page" id ="Food">
       {/* Page Title */}
       <h1 className="food-title">🍽️ Our Restaurant & Dining</h1>
 

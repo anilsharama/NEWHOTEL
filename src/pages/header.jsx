@@ -1,20 +1,20 @@
 import React from "react";
+import { HashLink } from "react-router-hash-link";
 import "./header.css";
-import { NavLink } from "react-router-dom";
 
 function Header() {
   return (
     <header className="header">
       <div className="logo">HOTEL</div>
       <nav className="nav">
-        <NavLink to="/#home" className="nav-link">Home</NavLink>
-        <NavLink to="/#Room" className="nav-link">Rooms</NavLink>
-        <NavLink to="/#Pool" className="nav-link">Pool</NavLink>
-        <NavLink to="/Dishs" className="nav-link">Food</NavLink>
-        <NavLink to="/Spa2" className="nav-link">Spa</NavLink>
-        <NavLink to="/#Servic" className="nav-link">Services</NavLink>
-        <NavLink to="/#about" className="nav-link">About</NavLink>
-        <NavLink to="/#contact" className="nav-link">Contact</NavLink>
+        <HashLink smooth to="/#home" className="nav-link">Home</HashLink>
+        <HashLink smooth to="/#Room" className="nav-link">Rooms</HashLink>
+        <HashLink smooth to="/#Pool" className="nav-link">Pool</HashLink>
+        <HashLink smooth to="/Dishs" className="nav-link">Food</HashLink>
+        <HashLink smooth to="/Spa2" className="nav-link">Spa</HashLink>
+        <HashLink smooth to="/#Servic" className="nav-link">Services</HashLink>
+        <HashLink smooth to="/#about" className="nav-link">About</HashLink>
+        <HashLink smooth to="/#contact" className="nav-link">Contact</HashLink>
       </nav>
     </header>
   );
